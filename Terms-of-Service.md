@@ -63,6 +63,14 @@ You may submit an appeal to us through our support section
 if you think you have been wrongfully blocked from our services.
 Content of the appeal may vary depending on the reason you were blocked.
 
+### Termination
+You can at any time ask us to remove your chat experience and RPG profile.
+Doing so will permanently remove your profile and prevent the bot from executing commands
+related to the system for you.
+Request private support to do so.
+
+Keep in mind that this will **not** exempt you from being logged by Sushi Bot's logging feature.
+
 
 ## Hosting
 
