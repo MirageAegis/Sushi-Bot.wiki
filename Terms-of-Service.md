@@ -74,8 +74,8 @@ The source code is provided as is, with no further modifications. We are under n
 help you with setting up your own instance of Sushi Bot other than the provided guide in this repository.
 
 ### Editing the source
-If you make changes to the source code, you are required to keep all copyright notices and the licence in all
-the provided source files. Additionally, you should state in the copyright notice files you have made changes
+If you make changes to the source code, you are required to keep all copyright- and permission notices in all
+the provided source files. Additionally, you should state in the copyright notice of files you have made changes
 when you made them and who you are.
 
 ### Liabilities
