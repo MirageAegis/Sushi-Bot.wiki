@@ -38,7 +38,7 @@ you must join [Sushi Hub](https://discord.gg/Pqv2JkDKAg) and apply for and recei
 
 ### Trading
 Everything related to the bot must stay within the bot. This means you **cannot** trade things related to
-the bot with things outside the bot, i.e. other bot currencies, real money, or other paid items.
+the bot with things outside the bot, i.e. other bot currencies, real money, or paid items.
 
 ### Fair use
 Do not abuse the bot. Abuse includes exploiting bugs for personal benefit and spamming bot commands.
