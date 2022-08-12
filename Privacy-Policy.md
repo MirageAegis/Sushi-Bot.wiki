@@ -40,11 +40,3 @@ at any time.
 You may at any time request private support from us regarding problems related to the bot, or reporting users or bugs.
 Information collected through private support will stay between you and us, and will be
 anonymised to all parties it affects unless requested otherwise.
-
-### Termination
-You can at any time ask us to remove your chat experience and RPG profile.
-Doing so will permanently remove your profile and prevent the bot from executing commands
-related to the system for you.
-Request private support to do so.
-
-Keep in mind that this will **not** exempt you from being logged.
