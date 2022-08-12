@@ -67,7 +67,7 @@ Content of the appeal may vary depending on the reason you were blocked.
 ## Hosting
 
 As Sushi Bot is an open source project, you are free to host your own instance of it. \
-Most of this can be found in the MIT license.
+Most of these terms can be found in the MIT license.
 
 ### Limitations
 The source code is provided as is, with no further modifications. We are under no circumstances required to
