@@ -16,7 +16,7 @@ If you by any chance breach these terms, we will terminate your:
 - access to our services and
 - all user data stored by us.
 
-Keep in mind that we also have a Privacy Policy that you will agree to by using Sushi Bot.
+Keep in mind that we also have a [Privacy Policy](https://github.com/MirageAegis/Sushi-Bot/wiki/Privacy-Policy) that you will agree to by using Sushi Bot.
 
 
 ## The Platform
