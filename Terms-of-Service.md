@@ -83,8 +83,7 @@ help you with setting up your own instance of Sushi Bot other than the provided 
 
 ### Editing the source
 If you make changes to the source code, you are required to keep all copyright- and permission notices in all
-the provided source files. Additionally, you should state in the copyright notice of files you have made changes
-when you made them and who you are.
+the provided source files. Additionally, you should add yourself to the notices of files you have edited.
 
 ### Liabilities
 We are under no event liable for any consequence of you hosting the bot yourself.
