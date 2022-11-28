@@ -11,7 +11,7 @@ When we say "you" or "your", we mean you, the user using our services.
 
 These Terms of Service are between us and our services, and you.
 
-By applying for or use our services, you ensure that you have read these terms and will follow them. \
+By applying for or using our services, you ensure that you have read these terms and will follow them. \
 If you by any chance breach these terms, we will terminate your:
 - access to our services and
 - all user data stored by us.
