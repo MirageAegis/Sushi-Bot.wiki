@@ -21,7 +21,7 @@ The required data for this feature to work is your server's ID and the ID of the
 wish to keep the logs in.
 Sushi Bot will then log changes to messages in your server, and changes to users in your server.
 We do not store any of the information that the bot may log and neither can we remove it.
-It is your responsibility as a server owner to use these logs for nothing nore than server moderation.
+It is your responsibility as a server owner to use these logs for nothing more than server moderation.
 **It is strictly forbidden to share this data with third parties in any form.**
 
 If you are in a server that uses this logging feature, you cannot be exempt from being logged.
