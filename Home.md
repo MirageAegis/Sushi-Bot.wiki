@@ -37,6 +37,8 @@ account on Discord, MongoDB Atlas database, and some more things.
 
 Sushi Bot was built with these tools and packages!
 
+### Tools and Languages
+
 - [Node.js][node]
 - [TypeScript][ts]
 - [MongoDB Atlas][mongo]
