@@ -172,6 +172,7 @@ const send = (): void => {
 const send: { (): void } = (): void => {
     // Code
 };
+```
 
 #### Return Type and Arrow Spacing
 
