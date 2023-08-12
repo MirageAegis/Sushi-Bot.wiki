@@ -50,7 +50,7 @@ Example:
 // Do this
 let kekw: boolean;
 
-// Don't doo this
+// Don't do this
 let kekl :boolean;
 ```
 
