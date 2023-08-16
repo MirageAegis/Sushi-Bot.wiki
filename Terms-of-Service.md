@@ -32,7 +32,7 @@ You must adhere Discord's [Terms of Service](https://discord.com/terms) and [Com
 The Bot, or Sushi Bot, is our primary service. It is available for virtual streamers (VTubers) and their
 communities to use.
 
-### Adding the bot to your server
+### Adding The Bot To Your Server
 To add the bot to your Discord server,
 you must join [Sushi Hub](https://discord.gg/Pqv2JkDKAg) and apply for and receive the "VTuber" role there.
 
@@ -40,7 +40,7 @@ you must join [Sushi Hub](https://discord.gg/Pqv2JkDKAg) and apply for and recei
 Everything related to the bot must stay within the bot. This means you **cannot** trade things related to
 the bot with things outside the bot, i.e. other bot currencies, real money, or paid items.
 
-### Fair use
+### Fair Use
 Do not abuse the bot. Abuse includes exploiting bugs for personal benefit and spamming bot commands.
 You are obligated to report bugs to us if and when you find them.
 
@@ -81,7 +81,7 @@ Most of these terms can be found in the MIT license.
 The source code is provided as is, with no further modifications. We are under no circumstances required to
 help you with setting up your own instance of Sushi Bot other than the provided guide in this repository.
 
-### Editing the source
+### Editing The Source
 If you make changes to the source code, you are required to keep all copyright- and permission notices in all
 the provided source files. Additionally, you should add yourself to the notices of files you have edited.
 
