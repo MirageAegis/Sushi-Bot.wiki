@@ -16,8 +16,8 @@ If you by any chance breach these terms, we will terminate your:
 - access to our services and
 - all user data stored by us.
 
-Keep in mind that we also have a [Privacy Policy][pp] that you will agree to,
-and a [Code of Conduct][coc] that you must adhere to by using Sushi Bot.
+Keep in mind that we also have a [Privacy Policy][PP] that you will agree to,
+and a [Code of Conduct][CoC] that you must adhere to by using Sushi Bot.
 
 
 ## The Platform
@@ -25,7 +25,7 @@ and a [Code of Conduct][coc] that you must adhere to by using Sushi Bot.
 Our services are provided primarily on Discord, although part of them are on GitHub.
 
 ### Discord's Terms
-You must adhere Discord's [Terms of Service][discord tos] and [Community Guidelines][discord cg] at all times.
+You must adhere Discord's [Terms of Service][discord ToS] and [Community Guidelines][discord CG] at all times.
 
 
 ## The Bot
@@ -35,7 +35,7 @@ communities to use.
 
 ### Adding The Bot To Your Server
 To add the bot to your Discord server,
-you must join [Sushi Hub][sushi hub] and apply for and receive the "VTuber" role there.
+you must join [Sushi Hub][Sushi Hub] and apply for and receive the "VTuber" role there.
 
 ### Trading
 Everything related to the bot must stay within the bot. This means you **cannot** trade things related to
@@ -89,8 +89,8 @@ the provided source files. Additionally, you should add yourself to the notices 
 ### Liabilities
 We are under no event liable for any consequence of you hosting the bot yourself.
 
-[pp]: ../Privacy-Policy
-[coc]: ../Code-of-Conduct
-[discord tos]: https://discord.com/terms
-[discord cg]: https://discord.com/guidelines
-[sushi hub]: https://discord.gg/Pqv2JkDKAg
+[PP]: ../Privacy-Policy
+[CoC]: ../Code-of-Conduct
+[discord ToS]: https://discord.com/terms
+[discord CG]: https://discord.com/guidelines
+[Sushi Hub]: https://discord.gg/Pqv2JkDKAg
