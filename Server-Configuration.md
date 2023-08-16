@@ -2,6 +2,7 @@ Sushi Bot offers services for Discord servers that you can configure.
 These services include moderation logs, automatic go-live posts, and automatic shout outs.
 
 To configure these features, you need to be a server administrator and use the `/config` command.
+Brief versions of the different sections on this wiki page can be found in the `/config help` command.
 
 
 ## Configuring Moderation Logs
