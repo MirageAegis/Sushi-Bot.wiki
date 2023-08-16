@@ -10,7 +10,7 @@ We will use the same definitions as the ones in our [Terms of Service](https://g
 
 Sushi Bot requires certain data to work properly.
 
-### Chat experience and RPG
+### Chat Experience and RPG
 The bot requires your Discord ID for storing a user profile for chat experience- and RPG system.
 This data is readily available to you and other users through the bot's commands.
 No other data is required for this feature to work.
@@ -45,12 +45,12 @@ This data can be removed by using the `/config golive` and `/config shoutout` re
 
 This is what we will do with the data collected through the support section of Sushi Hub
 
-### Public support
+### Public Support
 All messages sent in the public support channels in Sushi Hub's support section
 will be visible to anyone in the server. You may withdraw questions and suggestions
 at any time.
 
-### Private support
+### Private Support
 You may at any time request private support from us regarding problems related to the bot, or reporting users or bugs.
 Information collected through private support will stay between you and us, and will be
 anonymised to all parties it affects unless requested otherwise.
