@@ -27,7 +27,7 @@ If you want to remove the configuration for automatic go-live posts, simply use 
 without giving it a channel.
 
 Keep in mind that this feature only announces whenever the server owner goes live,
-not anyone else. This feature only works for Twitch streams.
+not anyone else. This feature only works for Twitch streams that appear as Discord activities.
 
 ### Message Template
 
@@ -52,7 +52,7 @@ You can also choose a message for Sushi Bot to use for the shout outs.
 If you want to remove the configuration for automatic shout outs, simply use the command
 without giving it a channel or role.
 
-This feature only works for Twitch streams.
+This feature only works for Twitch streams that appear as Discord activities.
 
 ### Message Template
 
