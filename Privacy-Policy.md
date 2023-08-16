@@ -15,9 +15,14 @@ The bot requires your Discord ID for storing a user profile for chat experience-
 This data is readily available to you and other users through the bot's commands.
 No other data is required for this feature to work.
 
-### Logging
+### Server Configurations
+
+Sushi Bot's utility features require server configurations, which include your server's ID and
+the IDs of certain parts of your server.
+
+#### Logging
 The bot offers a logging feature for server owners and moderators to utilise.
-The required data for this feature to work is your server's ID and the ID of the channel you
+The required data for this feature to work is the ID of the channel you
 wish to keep the logs in.
 Sushi Bot will then log changes to messages in your server, and changes to users in your server.
 We do not store any of the information that the bot may log and neither can we remove it.
@@ -25,6 +30,15 @@ It is your responsibility as a server owner to use these logs for nothing more t
 **It is strictly forbidden to share this data with third parties in any form.**
 
 If you are in a server that uses this logging feature, you cannot be exempt from being logged.
+
+#### Auto Go-live Posts and Auto Shout Outs
+Sushi Bot offers a feature for automatic shout outs and go-live posts.
+The required data for this feature to work is the channel IDs for the go-live posts and
+shout outs to be posted in (one for each feature enabled), the ID of the role to auto
+shout out, and the message templates for the go-live posts and shout outs
+(one for each feature enabled).
+
+This data can be removed by using the `/config golive` and `/config shoutout` respectively.
 
 
 ## Support
