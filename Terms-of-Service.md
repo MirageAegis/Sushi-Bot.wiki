@@ -23,7 +23,7 @@ Keep in mind that we also have a [Privacy Policy](https://github.com/MirageAegis
 
 Our services are provided primarily on Discord, although part of them are on GitHub.
 
-### Discord's terms
+### Discord's Terms
 You must adhere Discord's [Terms of Service](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines) at all times.
 
 
