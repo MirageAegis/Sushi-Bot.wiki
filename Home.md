@@ -33,7 +33,7 @@ be completely separate from ours, meaning that you'll need your own bot
 account on Discord, MongoDB Atlas database, and some more things.
 
 
-## Tools used
+## Tools Used
 
 Sushi Bot was built with these tools and packages!
 
