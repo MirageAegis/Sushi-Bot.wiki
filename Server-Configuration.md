@@ -37,8 +37,9 @@ template:
 - `{name}`, which will be replaced by your display name;
 - `{channel}`, which will be replaced with your Twitch username/channel name;
 - `{link}`, which will be replaced with your Twitch link;
-- `{title}`, which will be replaced with your stream title; and
-- `{game}`, which will be replaced with the game you're streaming.
+- `{title}`, which will be replaced with your stream title;
+- `{game}`, which will be replaced with the game you're streaming; and
+- `{nl}`, which will be replaced with a new line.
 
 
 ## Configuring Automatic Shout Outs
@@ -62,5 +63,6 @@ template:
 - `{name}`, which will be replaced by the display name of the streamer;
 - `{channel}`, which will be replaced with the Twitch username/channel name of the streamer;
 - `{link}`, which will be replaced with Twitch link to the stream;
-- `{title}`, which will be replaced with the streamer's stream title; and
-- `{game}`, which will be replaced with the game the streamer is streaming.
+- `{title}`, which will be replaced with the streamer's stream title;
+- `{game}`, which will be replaced with the game the streamer is streaming; and
+- `{nl}`, which will be replaced with a new line.
