@@ -66,3 +66,11 @@ template:
 - `{title}`, which will be replaced with the streamer's stream title;
 - `{game}`, which will be replaced with the game the streamer is streaming; and
 - `{nl}`, which will be replaced with a new line.
+
+## Configuring Reaction Roles
+
+To configure automatic shout outs in your server, use the `/config reactionroles` command.
+Use the command in the channel where you want the reaction roles to be, Sushi Bot will
+guide you through each step of creating reaction roles for your server. Keep in mind that
+only default emojis and emojis from your sever will work for the reaction roles, and that
+reaction roles can only be applied to roles beneath Sushi Bot's highest role.
