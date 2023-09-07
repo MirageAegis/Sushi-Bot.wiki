@@ -31,7 +31,7 @@ not anyone else. This feature only works for Twitch streams that appear as Disco
 
 ### Message Template
 
-The message can be used as a template, where you can make Sushi Bot insert certain things
+The message can be used as a template, where you can make Sushi Bot insert certain strings
 depending on the stream. These are the variables you can use in your go-live post message
 template:
 - `{name}`, which will be replaced by your display name;
@@ -57,7 +57,7 @@ This feature only works for Twitch streams that appear as Discord activities.
 
 ### Message Template
 
-The message can be used as a template, where you can make Sushi Bot insert certain things
+The message can be used as a template, where you can make Sushi Bot insert certain strings
 depending on the stream. These are the variables you can use in shout out messages
 template:
 - `{name}`, which will be replaced by the display name of the streamer;
@@ -69,8 +69,48 @@ template:
 
 ## Configuring Reaction Roles
 
-To configure automatic shout outs in your server, use the `/config reactionroles` command.
+To configure reaction roles in your server, use the `/config reactionroles` command.
 Use the command in the channel where you want the reaction roles to be, Sushi Bot will
 guide you through each step of creating reaction roles for your server. Keep in mind that
 only default emojis and emojis from your sever will work for the reaction roles, and that
 reaction roles can only be applied to roles beneath Sushi Bot's highest role.
+
+## Configuring Welcome Messages
+
+To configure automatic welcome messages in your server, use the `/config welcome` command.
+Choose a channel where you want Sushi Bot greet new members.
+You can also choose a message for Sushi Bot to use for the welcome messages.
+
+If you want to remove the configuration for automatic welcome messages, simply use the command
+without giving it a channel.
+
+### Message Template
+
+The message can be used as a template, where you can make Sushi Bot insert certain strings
+depending on the member and server. These are the variables you can use in welcome messages
+template:
+- `{name}`, which will be replaced by the display name of the new member;
+- `{ping}`, which will be replaced with a mention to the new member;
+- `{server}`, which will be replaced with the name of the server;
+- `{owner}`, which will be replaced with the display name of the owner; and
+- `{nl}`, which will be replaced with a new line.
+
+## Configuring Goodbye Messages
+
+To configure automatic goodbye messages in your server, use the `/config goodbye` command.
+Choose a channel where you want Sushi Bot say goodbye to members who leave.
+You can also choose a message for Sushi Bot to use for the goodbye messages.
+
+If you want to remove the configuration for automatic goodbye messages, simply use the command
+without giving it a channel.
+
+### Message Template
+
+The message can be used as a template, where you can make Sushi Bot insert certain strings
+depending on the member and server. These are the variables you can use in goodbye messages
+template:
+- `{name}`, which will be replaced by the display name of the new member;
+- `{ping}`, which will be replaced with a mention to the new member;
+- `{server}`, which will be replaced with the name of the server;
+- `{owner}`, which will be replaced with the display name of the owner; and
+- `{nl}`, which will be replaced with a new line.
