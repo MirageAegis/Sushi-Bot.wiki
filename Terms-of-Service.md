@@ -37,6 +37,12 @@ communities to use.
 To add the bot to your Discord server,
 you must join [Sushi Hub][Sushi Hub] and apply for and receive the "VTuber" role there.
 
+### The Blacklist
+By adding Sushi Bot to your server, you subscribe to our blacklist by default.
+This means that Sushi Bot will load the blacklist as soon as it joins your server.
+You can unsubscribe to the blacklist by revoking Sushi Bot's permission to ban
+users, but doing so will hinder some of the bot's functionalities.
+
 ### Trading
 Everything related to the bot must stay within the bot. This means you **cannot** trade things related to
 the bot with things outside the bot, i.e. other bot currencies, real money, or paid items.
