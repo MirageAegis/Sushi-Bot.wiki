@@ -38,12 +38,21 @@ If you are in a server that uses this logging feature, you cannot be exempt from
 
 #### Auto Go-live Posts and Auto Shout Outs
 Sushi Bot offers a feature for automatic shout outs and go-live posts.
-The required data for this feature to work is the channel IDs for the go-live posts and
+The required data for this feature to work are the channel IDs for the go-live posts and
 shout outs to be posted in (one for each feature enabled), the ID of the role to auto
 shout out, and the message templates for the go-live posts and shout outs
 (one for each feature enabled).
 
 This data can be removed by using the `/config golive` and `/config shoutout` respectively.
+
+#### Auto Welcome- and Goodbye messages
+Sushi Bot offers a feature for automatic welcome- and goodbye messages.
+The required data for this feature to work are the channel IDs for the welcome messages and
+goodbye messages to be posted in (one for each feature enabled)
+and the message templates for the welcome- and goodbye messages
+(one for each feature enabled).
+
+This data can be removed by using the `/config welcome` and `/config goodbye` respectively.
 
 
 ## Support
