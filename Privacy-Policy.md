@@ -15,6 +15,11 @@ The bot requires your Discord ID for storing a user profile for chat experience-
 This data is readily available to you and other users through the bot's commands.
 No other data is required for this feature to work.
 
+### Error Logging
+The bot will log errors to a channel in the official Discord server.
+The error log may contain information about the server where the error occurred and
+information about what or who triggered the error.
+
 ### Server Configurations
 
 Sushi Bot's utility features require server configurations, which include your server's ID and
