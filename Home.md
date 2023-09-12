@@ -1,9 +1,9 @@
 Welcome to the Sushi Bot wiki!
 
 Sushi Bot is an open source Discord Bot built for VTubers and their communities.
-It's currently a work in progress, with a few features planned.
-For now, it offers moderation commands and a means to keep VTubers' community
-servers relatively safe.
+It offers moderation tools, a cross-server blacklist, utility tools, and a few fun commands.
+
+Sushi Bot is 100% free to use with no way to support through funding.
 
 ## Where Can I Access Sushi Bot?
 
