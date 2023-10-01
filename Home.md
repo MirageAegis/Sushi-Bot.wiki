@@ -50,6 +50,7 @@ Sushi Bot was built with these tools and packages!
 - [discord.js][djs]
 - [dotenv][.env]
 - [Mongoose][mongoose]
+- [Axios][axios]
 
 ### Development Dependencies
 
@@ -68,6 +69,7 @@ Sushi Bot was built with these tools and packages!
 [djs]: https://discordjs.dev/
 [.env]: https://www.npmjs.com/package/dotenv
 [mongoose]: https://www.npmjs.com/package/mongoose
+[axios]: https://axios-http.com/
 [eslint]: https://eslint.org/
 [tslint]: https://typescript-eslint.io/
 [nodemon]: https://nodemon.io/
