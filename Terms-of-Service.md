@@ -95,8 +95,8 @@ the provided source files. Additionally, you should add yourself to the notices 
 ### Liabilities
 We are under no event liable for any consequence of you hosting the bot yourself.
 
-[PP]: ../Privacy-Policy
-[CoC]: ../Code-of-Conduct
+[PP]: ./Privacy-Policy
+[CoC]: ./Code-of-Conduct
 [discord ToS]: https://discord.com/terms
 [discord CG]: https://discord.com/guidelines
 [Sushi Hub]: https://discord.gg/Pqv2JkDKAg
