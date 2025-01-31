@@ -59,8 +59,8 @@ Sushi Bot was built with these tools and packages!
 - [Nodemon][nodemon]
 
 [community server]: https://discord.gg/Pqv2JkDKAg
-[ToS]: ../Terms-of-Service
-[PP]: ../Privacy-Policy
+[ToS]: ./Terms-of-Service
+[PP]: ./Privacy-Policy
 [node]: https://nodejs.org
 [ts]: https://www.typescriptlang.org/
 [mongo]: https://www.mongodb.com/atlas/database
